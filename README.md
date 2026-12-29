@@ -1,4 +1,4 @@
-# ai-ready-documentation-project
+# AI-Ready-Documentation-Project
 AI-ready documentation project for an AI-powered Shipment Management System. Includes user guides, AI agent instructions, workflows, decision tables, and testing scenarios.
 **A Practical Technical Writing Project for an AI-Powered Shipment Management System**
 ## 1. Project Overview
